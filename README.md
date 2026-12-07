@@ -36,4 +36,4 @@ First configure downloads and builds raylib, so it takes a minute. After that it
 
 ## Next task
 
-Write M0 here at the end of every session.
+Write draw the grid with the nested loops , then add the glider.
